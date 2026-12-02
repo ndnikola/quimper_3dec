@@ -1,176 +1,324 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Formation Accueil et vente – 3 et 4 décembre 2026 – HOP'Formation</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
-<style>
-:root{--navy:#1b2a49;--teal:#0b6f7e;--teal-l:#e3f3f5;--green:#1f8f5f;--orange:#c8590b;--bg:#f6f8fa;--ink:#1b2430}
-*{box-sizing:border-box}
-html{font-size:18px}
-body{margin:0;font-family:'Open Sans',Calibri,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}
-h1,h2,h3{font-family:'Poppins',Calibri,Arial,sans-serif;color:var(--navy);line-height:1.25}
-a{color:var(--teal)}
-a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--orange);outline-offset:2px}
-header{background:var(--navy);color:#fff;padding:1.4rem 1rem 1.2rem;border-bottom:6px solid var(--teal)}
-.wrap{max-width:820px;margin:0 auto}
-.brand{font-family:'Poppins',Arial,sans-serif;font-weight:700;font-size:1.5rem;letter-spacing:.5px}
-.brand span{color:#4fd1a5}
-header p{margin:.2rem 0 0;color:#dbe4f0}
-h1{color:#fff;font-size:1.7rem;margin:.9rem 0 .2rem}
-main{padding:1rem}
-section{background:#fff;border-radius:12px;padding:1.2rem 1.3rem;margin:1rem auto;max-width:820px;border:1px solid #d9e0e7;border-top:5px solid var(--teal)}
-section h2{margin-top:0;font-size:1.3rem}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:.8rem}
-.card{background:var(--teal-l);border-radius:10px;padding:.8rem 1rem}
-.card b{display:block;font-family:'Poppins',Arial,sans-serif;color:var(--navy);font-size:.95rem}
-table{width:100%;border-collapse:collapse;font-size:.95rem}
-th,td{border:1px solid #c5cfd8;padding:.5rem .6rem;text-align:left;vertical-align:top}
-th{background:var(--navy);color:#fff}
-ul{padding-left:1.2rem}
-label,legend{font-weight:600;display:block;margin:.8rem 0 .25rem}
-fieldset{border:1px solid #c5cfd8;border-radius:10px;margin:1rem 0;padding:.4rem 1rem 1rem}
-legend{padding:0 .4rem;color:var(--navy)}
-input[type=text],select,textarea{width:100%;font:inherit;padding:.6rem .7rem;border:2px solid #7d8b99;border-radius:8px;background:#fff;color:var(--ink)}
-textarea{min-height:6rem}
-.req{color:var(--orange)}
-.hint{font-size:.9rem;color:#46515e;font-weight:400}
-.skill{border-top:1px solid #dde3e9;padding:.7rem 0}
-.skill p{margin:0 0 .4rem;font-weight:600}
-.scale{display:flex;flex-wrap:wrap;gap:.5rem}
-.scale label{margin:0;font-weight:400;display:flex;align-items:center;gap:.4rem;border:2px solid #7d8b99;border-radius:8px;padding:.45rem .7rem;cursor:pointer;background:#fff}
-.scale input{width:1.2rem;height:1.2rem;accent-color:var(--teal)}
-.scale label:has(input:checked){background:var(--teal);color:#fff;border-color:var(--teal)}
-button{font:inherit;font-family:'Poppins',Arial,sans-serif;font-weight:600;background:var(--orange);color:#fff;border:0;border-radius:10px;padding:.8rem 1.6rem;cursor:pointer;margin-top:1rem}
-button:disabled{opacity:.6;cursor:wait}
-#msg{margin-top:1rem;padding:.8rem 1rem;border-radius:10px;display:none;font-weight:600}
-#msg.ok{display:block;background:#e3f6ec;border:2px solid var(--green);color:#14573a}
-#msg.err{display:block;background:#fdeee3;border:2px solid var(--orange);color:#7a3406}
-footer{text-align:center;color:#46515e;font-size:.9rem;padding:1rem 1rem 2rem}
-@media print{header{background:#fff;color:#000}button{display:none}}
-</style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Perfectionner son accueil et ses techniques de vente – HOP' Formation</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --vert:#7dbdac; --vert-dark:#01a3ac; --marine:#0b7c9d; --marine-dk:#0a6880;
+      --orange:#eeb652; --orange-dk:#e05a1a; --gris-clair:#f4f6f8; --gris-bord:#c9d3dd;
+      --texte:#22313f; --muted:#4d5b6a; --blanc:#fff;
+    }
+    html { font-size: 17px; }
+    body { font-family: Inter, Calibri, Arial, sans-serif; color: var(--texte); background: var(--gris-clair); line-height: 1.65; }
+    a { color: var(--marine); }
+    a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 3px solid var(--orange-dk); outline-offset: 2px; }
+
+    header { background:#fff; padding:12px 24px; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:12px; box-shadow:0 2px 8px rgba(0,0,0,.08); }
+    .header-brand img { height:75px; width:auto; display:block; }
+    .header-tag { background:var(--marine); color:#fff; font-family:'Poppins',sans-serif; font-size:13px; font-weight:600; padding:5px 14px; border-radius:20px; text-transform:uppercase; letter-spacing:.05em; }
+
+    .hero { background:linear-gradient(135deg,var(--marine) 0%,var(--marine-dk) 100%); color:#fff; padding:48px 24px 40px; text-align:center; }
+    .hero-eyebrow { font-family:'Poppins',sans-serif; font-size:13px; font-weight:600; color:#cdeee4; text-transform:uppercase; letter-spacing:.1em; margin-bottom:12px; }
+    .hero h1 { font-family:'Poppins',sans-serif; font-size:clamp(22px,5vw,34px); font-weight:700; line-height:1.2; margin-bottom:16px; }
+    .hero h1 em { font-style:normal; color:#cdeee4; }
+    .hero-meta { display:flex; flex-wrap:wrap; justify-content:center; gap:12px; margin-top:24px; }
+    .meta-pill { background:rgba(255,255,255,.12); border:1px solid rgba(255,255,255,.35); border-radius:30px; padding:6px 16px; font-size:15px; display:flex; align-items:center; gap:6px; }
+
+    .container { max-width:720px; margin:0 auto; padding:0 20px; }
+    .video-section, .section-card { background:#fff; border-radius:12px; margin:0 auto 24px; max-width:720px; overflow:hidden; box-shadow:0 2px 16px rgba(0,0,0,.07); }
+    .video-section { margin-top:32px; }
+    .video-header { background:var(--marine); color:#fff; padding:14px 24px; font-family:'Poppins',sans-serif; font-weight:600; font-size:16px; display:flex; align-items:center; gap:10px; }
+    .video-wrapper.portrait { height:480px; display:flex; justify-content:center; align-items:center; background:#000; }
+    .video-wrapper.portrait iframe { height:480px; width:270px; border:none; }
+    .video-caption { padding:14px 24px; font-size:15px; color:var(--muted); border-top:1px solid var(--gris-bord); }
+
+    .section-card-header { padding:16px 24px; font-family:'Poppins',sans-serif; font-weight:600; font-size:16px; border-bottom:1px solid var(--gris-bord); display:flex; align-items:center; gap:10px; color:var(--texte); }
+    .section-card-header .dot { width:10px; height:10px; border-radius:50%; background:var(--vert-dark); flex-shrink:0; }
+    .section-card-body { padding:20px 24px; }
+
+    .objectifs-list { list-style:none; display:flex; flex-direction:column; gap:10px; }
+    .objectifs-list li { display:flex; align-items:flex-start; gap:12px; font-size:16px; }
+    .objectifs-list li::before { content:'✓'; color:var(--marine); font-weight:700; flex-shrink:0; }
+
+    .jour-title { font-family:'Poppins',sans-serif; font-weight:600; font-size:15px; color:var(--marine); margin:6px 0 4px; }
+    .jour-title:not(:first-child) { margin-top:22px; }
+    .programme-item { display:grid; grid-template-columns:72px 1fr; border-bottom:1px solid var(--gris-bord); padding:12px 0; }
+    .programme-item:last-child { border-bottom:none; }
+    .programme-time { font-family:'Poppins',sans-serif; font-weight:600; font-size:14px; color:var(--marine); padding-top:2px; }
+    .programme-content strong { display:block; font-family:'Poppins',sans-serif; font-size:15px; font-weight:600; margin-bottom:2px; }
+    .programme-content span { font-size:14px; color:var(--muted); }
+    .programme-badge { display:inline-block; background:var(--gris-clair); border:1px solid var(--gris-bord); border-radius:20px; padding:2px 10px; font-size:12px; font-weight:600; color:var(--marine-dk); margin-top:6px; text-transform:uppercase; letter-spacing:.04em; }
+    .programme-badge.pause { background:#fff3e0; border-color:#e0a95a; color:#7a4a00; }
+
+    .infos-grid { display:grid; grid-template-columns:1fr 1fr; gap:16px; }
+    @media (max-width:480px){ .infos-grid{ grid-template-columns:1fr; } }
+    .info-item { background:var(--gris-clair); border-radius:8px; padding:14px 16px; display:flex; align-items:flex-start; gap:12px; }
+    .info-icon { font-size:22px; flex-shrink:0; }
+    .info-label { font-family:'Poppins',sans-serif; font-size:12px; font-weight:600; text-transform:uppercase; letter-spacing:.05em; color:var(--muted); margin-bottom:4px; }
+    .info-value { font-size:15px; font-weight:600; color:var(--marine-dk); }
+    .info-sub { font-size:14px; color:var(--muted); margin-top:2px; }
+    .prevoir { margin:18px 0 0 1.2rem; font-size:15px; }
+    .prevoir li { margin-bottom:6px; }
+    .access-note { margin-top:16px; font-size:15px; background:#eef7f5; border-left:4px solid var(--vert-dark); padding:12px 14px; border-radius:6px; }
+
+    .questionnaire-header { color:#1b2a49; background:linear-gradient(135deg,var(--orange) 0%,#f0a04b 100%); border-radius:12px 12px 0 0; }
+    .form-section-title { font-family:'Poppins',sans-serif; font-weight:600; font-size:14px; text-transform:uppercase; letter-spacing:.06em; color:var(--marine-dk); margin:22px 0 14px; padding-bottom:6px; border-bottom:2px solid var(--vert); }
+    .form-group { margin-bottom:18px; }
+    label, legend { display:block; font-size:16px; font-weight:600; color:var(--marine-dk); margin-bottom:6px; }
+    .label-hint { font-weight:400; font-size:14px; color:var(--muted); margin-left:4px; }
+    input[type=text], input[type=email], textarea, select { width:100%; border:2px solid #7d8b99; border-radius:8px; padding:10px 14px; font-family:Inter,sans-serif; font-size:16px; color:var(--texte); background:#fff; }
+    textarea { resize:vertical; min-height:90px; }
+    fieldset { border:none; }
+    .radio-group { display:flex; flex-direction:column; gap:8px; }
+    .radio-option { display:flex; align-items:center; gap:10px; cursor:pointer; font-size:16px; font-weight:400; color:var(--texte); padding:8px 12px; border-radius:8px; border:2px solid var(--gris-bord); margin:0; }
+    .radio-option:hover { background:#eef7f5; border-color:var(--vert-dark); }
+    .radio-option input { accent-color:var(--marine); width:18px; height:18px; flex-shrink:0; }
+    .skill { padding:12px 0; border-bottom:1px solid var(--gris-bord); }
+    .skill:last-child { border-bottom:none; }
+    .skill-q { font-size:16px; font-weight:600; color:var(--texte); margin-bottom:8px; }
+    .scale { display:flex; flex-wrap:wrap; gap:8px; }
+    .scale label { margin:0; display:flex; align-items:center; gap:8px; font-weight:600; color:var(--texte); border:2px solid #7d8b99; border-radius:8px; padding:8px 16px; cursor:pointer; background:#fff; }
+    .scale input { width:18px; height:18px; accent-color:var(--marine); }
+    .scale label:has(input:checked) { background:var(--marine); border-color:var(--marine); color:#fff; }
+    .scale-legend { font-size:14px; color:var(--muted); margin-bottom:6px; }
+
+    .btn-submit { width:100%; background:var(--marine); color:#fff; font-family:'Poppins',sans-serif; font-weight:600; font-size:17px; padding:14px 24px; border:none; border-radius:10px; cursor:pointer; margin-top:8px; display:flex; align-items:center; justify-content:center; gap:10px; }
+    .btn-submit:hover { background:var(--marine-dk); }
+    .btn-submit:disabled { opacity:.65; cursor:wait; }
+    .error-msg { display:none; margin-top:14px; background:#fdeee3; border:2px solid var(--orange-dk); border-radius:10px; padding:12px 16px; font-weight:600; color:#7a3406; }
+    .success-msg { display:none; background:#e8faf2; border:2px solid var(--vert-dark); border-radius:10px; padding:24px; text-align:center; margin-top:16px; }
+    .success-msg h3 { font-family:'Poppins',sans-serif; color:#0a5f66; font-size:19px; margin-bottom:8px; }
+    .success-msg p { font-size:15px; color:#1d5a44; }
+    .gdpr-notice { font-size:14px; color:var(--muted); margin-top:14px; padding:10px 14px; background:var(--gris-clair); border-radius:6px; border-left:3px solid var(--gris-bord); }
+
+    footer { background:var(--marine); color:rgba(255,255,255,.85); padding:40px 24px 28px; margin-top:40px; }
+    footer a { color:rgba(255,255,255,.9); text-decoration:none; } footer a:hover { color:#fff; text-decoration:underline; }
+    .footer-inner { max-width:720px; margin:0 auto; display:grid; grid-template-columns:1fr auto 1fr; gap:32px; align-items:start; }
+    .footer-col-center { text-align:center; } .footer-col-right { text-align:right; }
+    @media (max-width:600px){ .footer-inner{ grid-template-columns:1fr; text-align:left; } .footer-col-right{ text-align:left; } .footer-col-center{ text-align:left; } }
+    @media (max-width:600px){ .hero{ padding:32px 16px 28px; } .section-card-body{ padding:16px; } }
+  </style>
 </head>
 <body>
-<header><div class="wrap">
-<div class="brand">HOP<span>'</span>Formation</div>
-<p>Organisme de formation certifié Qualiopi</p>
-<h1>Perfectionner son accueil et ses techniques de vente</h1>
-<p>Formation inter-entreprises · 3 et 4 décembre 2026 · Quimper</p>
-</div></header>
-<main>
 
-<section aria-labelledby="acces">
-<h2 id="acces">Infos pratiques et accès</h2>
-<div class="grid">
-<div class="card"><b>Dates</b>Jeudi 3 et vendredi 4 décembre 2026</div>
-<div class="card"><b>Horaires</b>9h00 – 12h30 et 13h30 – 17h00<br>Accueil à partir de 8h50</div>
-<div class="card"><b>Lieu</b>CAE 29 / Chrysalide<br>1 Alez ar Waremm, 29000 Quimper<br><a href="https://www.openstreetmap.org/search?query=1%20Alez%20ar%20Waremm%20Quimper" target="_blank" rel="noopener">Voir le plan (nouvel onglet)</a></div>
-<div class="card"><b>Salles</b>Jeudi 3 : salle Krennvent<br>Vendredi 4 : salle Bihan</div>
-<div class="card"><b>Formateur</b>Nicolas Ducamp</div>
-<div class="card"><b>Contact sur place</b>CAE 29 / Chrysalide :<br><a href="tel:+33298660999">02 98 66 09 99</a></div>
+<header>
+  <div class="header-brand"><img src="https://www.hopformation.com/wph/wp-content/uploads/2025/11/Logo-HOPFormation.png" alt="HOP' Formation"></div>
+  <div class="header-tag">Formation professionnelle</div>
+</header>
+
+<div class="hero">
+  <div class="hero-eyebrow">Formation inter-entreprises · Commerce – Vente</div>
+  <h1>Perfectionner son accueil<br><em>et ses techniques de vente</em></h1>
+  <div class="hero-meta">
+    <div class="meta-pill"><span aria-hidden="true">📅</span> 3 et 4 décembre 2026</div>
+    <div class="meta-pill"><span aria-hidden="true">📍</span> CAE29 – Quimper</div>
+    <div class="meta-pill"><span aria-hidden="true">🕘</span> 9h00 – 17h00</div>
+    <div class="meta-pill"><span aria-hidden="true">👥</span> Inter-entreprises</div>
+  </div>
 </div>
-<h3>À prévoir</h3>
-<ul>
-<li>Un produit, un service ou une prestation de votre activité, pour construire votre argumentaire de vente le jour 2.</li>
-<li>Deux ou trois situations d'accueil ou de vente vécues, réussies ou délicates, qui serviront de cas pratiques.</li>
-<li>Un agenda (téléphone ou papier) : vous y noterez vos petits pas à la fin de la formation.</li>
-</ul>
-<h3>Accessibilité et adaptation</h3>
-<p>Si vous avez besoin d'un aménagement (accès, supports, rythme, installation), prévenez-nous avant la formation. Contact HOP'Formation : <a href="tel:+33296615822">02 96 61 58 22</a> ou <a href="mailto:contact@hopformation.com">contact@hopformation.com</a>. Référente handicap : Justine Hamon, <a href="tel:+33649013809">06 49 01 38 09</a>, <a href="mailto:justine.hamon@itcformation.com">justine.hamon@itcformation.com</a>.</p>
-</section>
 
-<section aria-labelledby="prog">
-<h2 id="prog">Au programme</h2>
-<table>
-<caption class="hint" style="text-align:left;margin-bottom:.4rem">Deux journées de pratique, avec des jeux de rôle entre métiers différents.</caption>
-<thead><tr><th scope="col">Jour 1 – L'accueil et la relation client</th><th scope="col">Jour 2 – La vente et la négociation</th></tr></thead>
-<tbody><tr>
-<td><ul><li>Les enjeux et les fondamentaux de l'accueil</li><li>Diagnostic de son propre accueil</li><li>Écoute active, reformulation, questionnement</li><li>Jeux de rôle de découverte client</li></ul></td>
-<td><ul><li>Adapter son discours aux profils de clients</li><li>Construire un argumentaire centré sur les bénéfices</li><li>Vente additionnelle et croisée</li><li>Objections, négociation, conclusion</li><li>Mon plan d'action en petits pas</li></ul></td>
-</tr></tbody></table>
-</section>
+<!-- VIDÉO : remplace l'identifiant YouTube par celui de ta vidéo pour cette session, ou supprime ce bloc -->
+<div class="video-section container" style="padding:0;">
+  <div class="video-header"><span aria-hidden="true">▶</span> Message de votre formateur</div>
+  <div class="video-wrapper portrait">
+    <iframe width="270" height="480" src="https://www.youtube.com/embed/uFahyvx5wDs?si=jQ63vY9TuVM5jGi5" title="Message de votre formateur" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  </div>
+  <div class="video-caption">Votre formateur · HOP' Formation</div>
+</div>
 
-<section aria-labelledby="quest">
-<h2 id="quest">Questionnaire de positionnement</h2>
-<p>Environ 5 minutes. Il aide le formateur à préparer des cas proches de votre quotidien. Il ne donne lieu à aucune note. Les champs marqués <span class="req" aria-hidden="true">*</span> sont obligatoires.</p>
-<form id="f" novalidate>
-<label for="prenom">Prénom <span class="req" aria-hidden="true">*</span></label>
-<input type="text" id="prenom" name="prenom" autocomplete="given-name" required>
-<label for="nom">Nom <span class="req" aria-hidden="true">*</span></label>
-<input type="text" id="nom" name="nom" autocomplete="family-name" required>
-<label for="entreprise">Entreprise <span class="req" aria-hidden="true">*</span></label>
-<select id="entreprise" name="entreprise" required>
-<option value="">Choisir…</option>
-<option>ARCHI 2G</option>
-<option>Distri Club Médical</option>
-<option>ADHAP / DOMIDOM</option>
-<option>Le Goûter Bigouden</option>
-<option>Autre</option>
-</select>
-<label for="fonction">Votre fonction</label>
-<input type="text" id="fonction" name="fonction" autocomplete="organization-title">
+<div class="section-card container" style="padding:0;">
+  <div class="section-card-header"><div class="dot"></div>Objectifs de la formation</div>
+  <div class="section-card-body">
+    <ul class="objectifs-list">
+      <li>Maîtriser les techniques d'accueil et de communication</li>
+      <li>Identifier les besoins du client par l'écoute, la reformulation et le questionnement</li>
+      <li>Présenter un produit ou un service avec un argumentaire centré sur les bénéfices client</li>
+      <li>Proposer un produit complémentaire sans forcer</li>
+      <li>Gérer les objections et conclure une vente sans pression</li>
+      <li>Repartir avec un plan d'action en petits pas, inscrit à votre agenda</li>
+    </ul>
+  </div>
+</div>
 
-<fieldset>
-<legend>Où en êtes-vous aujourd'hui ? <span class="req" aria-hidden="true">*</span></legend>
-<p class="hint">1 = pas du tout à l'aise · 2 = peu à l'aise · 3 = moyennement à l'aise · 4 = à l'aise · 5 = très à l'aise</p>
-<div id="skills"></div>
-</fieldset>
+<div class="section-card container" style="padding:0;">
+  <div class="section-card-header"><div class="dot"></div>Programme des deux journées</div>
+  <div class="section-card-body">
+    <div class="jour-title">Jeudi 3 décembre · Salle Krennvent · L'accueil et la relation client</div>
+    <div class="programme-item"><div class="programme-time">9h00</div><div class="programme-content"><strong>Accueil et tour de table</strong><span>Présentation, attentes, règles du jeu</span></div></div>
+    <div class="programme-item"><div class="programme-time">9h30</div><div class="programme-content"><strong>Mes meilleures et pires expériences d'accueil</strong><span>Échanges en binômes entre métiers différents</span><div><span class="programme-badge">Échanges</span></div></div></div>
+    <div class="programme-item"><div class="programme-time">10h30</div><div class="programme-content"><strong>Les fondamentaux de l'accueil</strong><span>Première impression, posture, sourire, regard, voix</span><div><span class="programme-badge">Apport + pratique</span></div></div></div>
+    <div class="programme-item"><div class="programme-time">11h30</div><div class="programme-content"><strong>Diagnostic de son propre accueil</strong><span>Mises en situation, retours bienveillants</span><div><span class="programme-badge">Mise en situation</span></div></div></div>
+    <div class="programme-item"><div class="programme-time">12h30</div><div class="programme-content"><strong>Pause déjeuner</strong><span>Repas libre aux alentours</span><div><span class="programme-badge pause">Pause</span></div></div></div>
+    <div class="programme-item"><div class="programme-time">13h30</div><div class="programme-content"><strong>Écouter, reformuler, questionner</strong><span>Créer la confiance et comprendre le besoin</span><div><span class="programme-badge">Apport + exercices</span></div></div></div>
+    <div class="programme-item"><div class="programme-time">15h15</div><div class="programme-content"><strong>Jeux de rôle : la découverte client</strong><span>Situations tirées de vos métiers</span><div><span class="programme-badge">Pratique</span></div></div></div>
+    <div class="programme-item"><div class="programme-time">16h30</div><div class="programme-content"><strong>Bilan de la journée</strong><span>Quiz et premier petit pas à tester demain</span></div></div>
 
-<label for="situations">Une situation d'accueil ou de vente que vous aimeriez travailler <span class="req" aria-hidden="true">*</span></label>
-<textarea id="situations" name="situations" required></textarea>
-<label for="attentes">Ce que vous attendez de ces deux jours <span class="req" aria-hidden="true">*</span></label>
-<textarea id="attentes" name="attentes" required></textarea>
-<label for="clients">Qui sont vos clients au quotidien ?</label>
-<textarea id="clients" name="clients"></textarea>
+    <div class="jour-title">Vendredi 4 décembre · Salle Bihan · La vente et la négociation</div>
+    <div class="programme-item"><div class="programme-time">9h00</div><div class="programme-content"><strong>Retour sur la veille</strong><span>Ce que vous avez testé</span></div></div>
+    <div class="programme-item"><div class="programme-time">9h20</div><div class="programme-content"><strong>S'adapter aux profils de clients</strong><span>Clients exigeants ou mécontents, clients accompagnés</span><div><span class="programme-badge">Études de cas</span></div></div></div>
+    <div class="programme-item"><div class="programme-time">10h45</div><div class="programme-content"><strong>Construire son argumentaire de vente</strong><span>Bénéfices avant caractéristiques, CQQCOQP, storytelling</span><div><span class="programme-badge">Exercice</span></div></div></div>
+    <div class="programme-item"><div class="programme-time">12h30</div><div class="programme-content"><strong>Pause déjeuner</strong><span>Repas libre aux alentours</span><div><span class="programme-badge pause">Pause</span></div></div></div>
+    <div class="programme-item"><div class="programme-time">13h30</div><div class="programme-content"><strong>Vente additionnelle et vente croisée</strong><span>Proposer sans forcer</span><div><span class="programme-badge">Mise en pratique</span></div></div></div>
+    <div class="programme-item"><div class="programme-time">14h30</div><div class="programme-content"><strong>Objections, négociation et conclusion</strong><span>Jeux de rôle entre métiers différents</span><div><span class="programme-badge">Pratique</span></div></div></div>
+    <div class="programme-item"><div class="programme-time">16h20</div><div class="programme-content"><strong>Mon plan d'action en petits pas</strong><span>3 micro-actions datées et notées à votre agenda</span></div></div>
+    <div class="programme-item"><div class="programme-time">17h00</div><div class="programme-content"><strong>Fin de la formation</strong></div></div>
+  </div>
+</div>
 
-<p class="hint">Vos réponses sont lues par le formateur et HOP'Formation, uniquement pour préparer et adapter la formation.</p>
-<button type="submit" id="send">Envoyer mes réponses</button>
-<div id="msg" role="status" aria-live="polite"></div>
-</form>
-</section>
-</main>
-<footer>HOP'Formation by ITC Groupe · 11 rue Charles Coulomb, 22950 Trégueux · 02 96 61 58 22 · contact@hopformation.com</footer>
+<div class="section-card container" style="padding:0;">
+  <div class="section-card-header"><div class="dot"></div>Informations pratiques</div>
+  <div class="section-card-body">
+    <div class="infos-grid">
+      <div class="info-item"><div class="info-icon" aria-hidden="true">📅</div><div><div class="info-label">Dates</div><div class="info-value">Jeudi 3 et vendredi 4 décembre 2026</div></div></div>
+      <div class="info-item"><div class="info-icon" aria-hidden="true">🕘</div><div><div class="info-label">Horaires</div><div class="info-value">9h00 – 12h30 et 13h30 – 17h00</div><div class="info-sub">Accueil dès 8h50</div></div></div>
+      <div class="info-item"><div class="info-icon" aria-hidden="true">📍</div><div><div class="info-label">Lieu</div><div class="info-value">CAE29 / Chrysalide – Quimper</div><div class="info-sub">1 Alez ar Waremm, 29000 Quimper</div></div></div>
+      <div class="info-item"><div class="info-icon" aria-hidden="true">🚪</div><div><div class="info-label">Salles</div><div class="info-value">Jeudi : Krennvent<br>Vendredi : Bihan</div></div></div>
+      <div class="info-item"><div class="info-icon" aria-hidden="true">📞</div><div><div class="info-label">Contact sur place</div><div class="info-value"><a href="tel:+33298660999">02 98 66 09 99</a></div><div class="info-sub">CAE 29 / Chrysalide</div></div></div>
+      <div class="info-item"><div class="info-icon" aria-hidden="true">🍽️</div><div><div class="info-label">Repas</div><div class="info-value">Déjeuner libre (non fourni)</div></div></div>
+    </div>
+    <ul class="prevoir">
+      <li>Un produit, un service ou une prestation de votre activité : vous construirez votre argumentaire de vente dessus le vendredi.</li>
+      <li>Deux ou trois situations d'accueil ou de vente vécues, réussies ou délicates, qui serviront de cas pratiques.</li>
+      <li>Votre agenda (téléphone ou papier) pour noter vos petits pas.</li>
+    </ul>
+    <p class="access-note"><strong>Besoin d'un aménagement ?</strong> Prévenez-nous avant la formation : HOP'Formation <a href="tel:+33296615822">02 96 61 58 22</a>, ou notre référente handicap Justine Hamon, <a href="tel:+33649013809">06 49 01 38 09</a>, <a href="mailto:justine.hamon@itcformation.com">justine.hamon@itcformation.com</a>.</p>
+  </div>
+</div>
+
+<div class="section-card container" style="padding:0;">
+  <div class="section-card-header"><div class="dot"></div>Accès – CAE29 Quimper</div>
+  <div style="padding:16px 24px 12px;"><p style="font-size:15px;color:var(--muted);margin-bottom:12px;"><span aria-hidden="true">📍</span> <strong style="color:var(--marine-dk);">1 Alez ar Waremm – 29000 Quimper</strong></p></div>
+  <div style="overflow:hidden;border-radius:0 0 12px 12px;height:260px;">
+    <iframe title="Carte CAE29 Quimper" width="100%" height="260" style="border:0;display:block;" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=1+Alez+ar+Waremm,+29000+Quimper,+France&output=embed&z=15"></iframe>
+  </div>
+</div>
+
+<div class="section-card container" style="padding:0;margin-bottom:40px;">
+  <div class="section-card-header questionnaire-header"><span aria-hidden="true">📋</span>Questionnaire amont – 5 minutes</div>
+  <div class="section-card-body">
+    <p style="font-size:15px;color:var(--muted);margin-bottom:20px;">Pour que ces deux journées soient utiles <strong>pour vous</strong>, j'ai besoin de vous connaître un peu avant. Aucune note : vos réponses restent confidentielles et servent uniquement à préparer la formation. <span style="color:var(--orange-dk)">*</span> = obligatoire.</p>
+
+    <form id="form" novalidate>
+      <div class="form-section-title">1 · Votre contexte</div>
+      <div class="form-group"><label for="nom">Prénom et nom <span style="color:var(--orange-dk)">*</span></label><input type="text" id="nom" name="nom" autocomplete="name" placeholder="Ex : Marie Dupont" required /></div>
+      <div class="form-group"><label for="poste">Votre poste / fonction</label><input type="text" id="poste" name="poste" placeholder="Ex : Vendeuse, chargée d'accueil, dirigeant..." /></div>
+      <div class="form-group"><label for="entreprise">Votre entreprise / structure <span style="color:var(--orange-dk)">*</span></label><input type="text" id="entreprise" name="entreprise" placeholder="Ex : ARCHI 2G, Distri Club Médical, ADHAP, Le Goûter Bigouden..." required /></div>
+      <div class="form-group"><label for="anciennete">Depuis combien de temps êtes-vous dans ce poste ?</label>
+        <select id="anciennete" name="anciennete"><option value="">-- Choisir --</option><option>Moins de 6 mois</option><option>6 mois à 2 ans</option><option>2 à 5 ans</option><option>Plus de 5 ans</option></select></div>
+
+      <div class="form-section-title">2 · Votre expérience terrain</div>
+      <fieldset class="form-group"><legend>À quelle fréquence êtes-vous en contact avec des clients ?</legend>
+        <div class="radio-group">
+          <label class="radio-option"><input type="radio" name="frequence" value="rarement"> Rarement (quelques fois par mois)</label>
+          <label class="radio-option"><input type="radio" name="frequence" value="parfois"> Plusieurs fois par semaine</label>
+          <label class="radio-option"><input type="radio" name="frequence" value="souvent"> Tous les jours</label>
+          <label class="radio-option"><input type="radio" name="frequence" value="quotidien"> En continu, c'est le cœur de mon métier</label>
+        </div></fieldset>
+
+      <fieldset class="form-group"><legend>Où en êtes-vous aujourd'hui ? <span style="color:var(--orange-dk)">*</span></legend>
+        <p class="scale-legend">1 = pas du tout à l'aise · 3 = moyennement à l'aise · 5 = très à l'aise</p>
+        <div id="skills"></div></fieldset>
+
+      <div class="form-group"><label for="situation">Une situation d'accueil ou de vente que vous aimeriez travailler <span class="label-hint">– sans nommer les personnes</span></label>
+        <textarea id="situation" name="situation" placeholder="Ex : Un client réservé qui répond à peine, un client qui hésite sur le prix..."></textarea></div>
+
+      <div class="form-section-title">3 · Vos attentes</div>
+      <div class="form-group"><label for="attente">Ce que vous voulez vraiment travailler pendant ces deux jours <span style="color:var(--orange-dk)">*</span></label>
+        <textarea id="attente" name="attente" placeholder="Ex : Oser parler de mes produits, être à l'aise dans les premiers échanges..." required></textarea></div>
+      <fieldset class="form-group"><legend>Avez-vous déjà suivi une formation accueil ou vente ?</legend>
+        <div class="radio-group">
+          <label class="radio-option"><input type="radio" name="formation_deja" value="non"> Non, c'est une première</label>
+          <label class="radio-option"><input type="radio" name="formation_deja" value="oui_ancien"> Oui, il y a longtemps</label>
+          <label class="radio-option"><input type="radio" name="formation_deja" value="oui_recent"> Oui, récemment</label>
+        </div></fieldset>
+
+      <div class="form-section-title">4 · Informations pratiques</div>
+      <div class="form-group"><label for="email">Votre email <span class="label-hint">– pour vous envoyer les supports après la formation</span></label><input type="email" id="email" name="email" autocomplete="email" placeholder="prenom@exemple.fr" /></div>
+      <div class="form-group"><label for="contrainte">Une contrainte ou une information utile à connaître avant la formation ? <span class="label-hint">– facultatif</span></label>
+        <textarea id="contrainte" name="contrainte" style="min-height:70px;" placeholder="Ex : je dois partir à 16h30, j'ai besoin d'un support en gros caractères..."></textarea></div>
+
+      <button type="submit" class="btn-submit" id="send"><span>Envoyer mes réponses</span><span aria-hidden="true">→</span></button>
+      <div class="error-msg" id="error" role="alert"></div>
+      <div class="gdpr-notice">Vos réponses sont utilisées uniquement pour préparer la formation des 3 et 4 décembre 2026. Elles ne sont pas partagées à des tiers.</div>
+      <div class="success-msg" id="success" role="status">
+        <h3>✓ Questionnaire reçu !</h3>
+        <p>Merci. Vos réponses ont été transmises.<br>La formation se tiendra les <strong>3 et 4 décembre 2026</strong> au <strong>CAE29 – 1 Alez ar Waremm, 29000 Quimper</strong>, de 9h00 à 17h00.</p>
+      </div>
+    </form>
+  </div>
+</div>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-col">
+      <img src="https://www.hopformation.com/wph/wp-content/uploads/2025/11/Logo-HOPFormation-Copie.png" alt="HOP' Formation" style="height:60px;margin-bottom:16px;display:block;">
+      <p style="font-size:14px;line-height:1.8;"><strong style="color:#fff;">HOP'Formation</strong><br>11, rue Charles Coulomb<br>22950 Trégueux<br><a href="mailto:contact@hopformation.com">contact@hopformation.com</a><br><a href="tel:0296615822">02 96 61 58 22</a></p>
+    </div>
+    <div class="footer-col footer-col-center"><img src="https://www.hopformation.com/wph/wp-content/uploads/2024/12/Logo-Qualiopi-1024x1024.png" alt="Qualiopi" style="height:80px;width:auto;"></div>
+    <div class="footer-col footer-col-right">
+      <p style="font-size:13px;font-weight:600;color:#fff;margin-bottom:10px;text-transform:uppercase;letter-spacing:.05em;">Nos réseaux sociaux</p>
+      <div style="display:flex;flex-direction:column;gap:6px;margin-bottom:20px;font-size:14px;">
+        <a href="https://www.linkedin.com/company/hop-formation" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://www.instagram.com/hopformation/" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://www.facebook.com/people/HOPFormation/61574180511352/" target="_blank" rel="noopener">Facebook</a>
+      </div>
+      <nav style="display:flex;flex-direction:column;gap:6px;font-size:14px;">
+        <a href="https://www.hopformation.com/contact/">Contact</a>
+        <a href="https://www.hopformation.com/informations-legales/">Informations légales</a>
+        <a href="https://www.hopformation.com/sitemap_index.xml" target="_blank" rel="noopener">Plan du site</a>
+      </nav>
+    </div>
+  </div>
+  <div style="border-top:1px solid rgba(255,255,255,.25);margin-top:28px;padding-top:16px;font-size:13px;text-align:center;">© 2026 HOP' Formation – Tous droits réservés</div>
+</footer>
 
 <script>
-// URL de déploiement de l'application web Google Apps Script (voir apps-script.gs)
-const SCRIPT_URL = "";
+  var SKILLS = [
+    ['auto_accueil','Accueillir un client avec une posture et une communication adaptées'],
+    ['auto_besoin','Identifier le besoin d\'un client en l\'écoutant et en posant les bonnes questions'],
+    ['auto_argumentaire','Présenter un produit ou un service en parlant des bénéfices pour le client'],
+    ['auto_additionnelle','Proposer un produit ou un service complémentaire sans forcer'],
+    ['auto_objections','Répondre aux objections et conclure une vente'],
+    ['auto_aisance','Être à l\'aise à l\'oral face à un client']
+  ];
+  var box = document.getElementById('skills');
+  SKILLS.forEach(function(s, i){
+    var d = document.createElement('div'); d.className = 'skill';
+    d.setAttribute('role','radiogroup'); d.setAttribute('aria-labelledby','sk'+i);
+    var h = '<p class="skill-q" id="sk'+i+'">'+s[1]+'</p><div class="scale">';
+    for (var n=1; n<=5; n++) h += '<label><input type="radio" name="'+s[0]+'" value="'+n+'"> '+n+'</label>';
+    d.innerHTML = h + '</div>'; box.appendChild(d);
+  });
 
-const SKILLS = [
- ["accueil","Accueillir un client avec une posture et une communication adaptées"],
- ["besoin","Identifier le besoin d'un client en l'écoutant et en posant les bonnes questions"],
- ["argumentaire","Présenter un produit ou un service en parlant des bénéfices pour le client"],
- ["additionnelle","Proposer un produit ou un service complémentaire sans forcer"],
- ["objections","Répondre aux objections et conclure une vente"],
- ["aisance","Être à l'aise à l'oral face à un client"]
-];
-const box=document.getElementById('skills');
-SKILLS.forEach(([k,t],i)=>{
-  const d=document.createElement('div');d.className='skill';
-  d.setAttribute('role','radiogroup');d.setAttribute('aria-labelledby','sk'+i);
-  let h='<p id="sk'+i+'">'+t+'</p><div class="scale">';
-  for(let n=1;n<=5;n++){h+='<label><input type="radio" name="'+k+'" value="'+n+'"'+(n===1?' required':'')+'> '+n+'</label>';}
-  d.innerHTML=h+'</div>';box.appendChild(d);
-});
-const f=document.getElementById('f'),msg=document.getElementById('msg'),btn=document.getElementById('send');
-function show(c,t){msg.className=c;msg.textContent=t;msg.scrollIntoView({block:'nearest'});}
-f.addEventListener('submit',async e=>{
-  e.preventDefault();msg.className='';msg.style.display='none';
-  const required=['prenom','nom','entreprise','situations','attentes'];
-  for(const id of required){const el=document.getElementById(id);if(!el.value.trim()){show('err','Merci de renseigner : '+f.querySelector('label[for='+id+']').textContent.replace('*','').trim()+'.');el.focus();return;}}
-  for(const [k,t] of SKILLS){if(!f.querySelector('input[name='+k+']:checked')){show('err','Merci de choisir une valeur de 1 à 5 pour : '+t+'.');f.querySelector('input[name='+k+']').focus();return;}}
-  if(!SCRIPT_URL){show('err','Le questionnaire n\'est pas encore relié à la feuille de réponses. Prévenez le formateur.');return;}
-  const data={date:new Date().toLocaleString('fr-FR',{timeZone:'Europe/Paris'})};
-  new FormData(f).forEach((v,k)=>data[k]=v);
-  btn.disabled=true;btn.textContent='Envoi en cours…';
-  try{
-    await fetch(SCRIPT_URL,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(data)});
-    f.reset();show('ok','Merci, vos réponses sont bien envoyées. À jeudi à Quimper !');
-  }catch(err){show('err','L\'envoi a échoué. Vérifiez votre connexion et réessayez.');}
-  btn.disabled=false;btn.textContent='Envoyer mes réponses';
-});
+  var form = document.getElementById('form'), err = document.getElementById('error'), btn = document.getElementById('send');
+  function fail(t, el){ err.textContent = t; err.style.display = 'block'; if (el) el.focus(); }
+  form.addEventListener('submit', function(e){
+    e.preventDefault(); err.style.display = 'none';
+    var need = [['nom','Prénom et nom'],['entreprise','Entreprise'],['attente','Ce que vous voulez travailler']];
+    for (var i=0; i<need.length; i++){
+      var el = document.getElementById(need[i][0]);
+      if (!el.value.trim()){ el.style.borderColor = '#e53e3e'; return fail('Merci de renseigner : ' + need[i][1] + '.', el); }
+    }
+    for (var j=0; j<SKILLS.length; j++){
+      if (!form.querySelector('input[name='+SKILLS[j][0]+']:checked'))
+        return fail('Merci de choisir une valeur de 1 à 5 pour : ' + SKILLS[j][1] + '.', form.querySelector('input[name='+SKILLS[j][0]+']'));
+    }
+    btn.disabled = true;
+    fetch('https://script.google.com/macros/s/AKfycbxklb8CR_sZmfzdiwEw3hyzJsJuWliPhnvoOn5fWbKk-3kOCHzUcUBI3c2NI1_bS_Mo/exec', {
+      method: 'POST', mode: 'no-cors', body: new FormData(form)
+    }).then(function(){
+      document.getElementById('success').style.display = 'block';
+      btn.style.display = 'none';
+      document.getElementById('success').scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }).catch(function(){
+      btn.disabled = false;
+      fail('L\'envoi a échoué. Vérifiez votre connexion et réessayez.');
+    });
+  });
 </script>
 </body>
 </html>
