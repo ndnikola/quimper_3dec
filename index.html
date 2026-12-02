@@ -29,12 +29,8 @@
     .meta-pill { background:rgba(255,255,255,.12); border:1px solid rgba(255,255,255,.35); border-radius:30px; padding:6px 16px; font-size:15px; display:flex; align-items:center; gap:6px; }
 
     .container { max-width:720px; margin:0 auto; padding:0 20px; }
-    .video-section, .section-card { background:#fff; border-radius:12px; margin:0 auto 24px; max-width:720px; overflow:hidden; box-shadow:0 2px 16px rgba(0,0,0,.07); }
-    .video-section { margin-top:32px; }
-    .video-header { background:var(--marine); color:#fff; padding:14px 24px; font-family:'Poppins',sans-serif; font-weight:600; font-size:16px; display:flex; align-items:center; gap:10px; }
-    .video-wrapper.portrait { height:480px; display:flex; justify-content:center; align-items:center; background:#000; }
-    .video-wrapper.portrait iframe { height:480px; width:270px; border:none; }
-    .video-caption { padding:14px 24px; font-size:15px; color:var(--muted); border-top:1px solid var(--gris-bord); }
+    .section-card { background:#fff; border-radius:12px; margin:0 auto 24px; max-width:720px; overflow:hidden; box-shadow:0 2px 16px rgba(0,0,0,.07); }
+    .hero + .section-card { margin-top:32px; }
 
     .section-card-header { padding:16px 24px; font-family:'Poppins',sans-serif; font-weight:600; font-size:16px; border-bottom:1px solid var(--gris-bord); display:flex; align-items:center; gap:10px; color:var(--texte); }
     .section-card-header .dot { width:10px; height:10px; border-radius:50%; background:var(--vert-dark); flex-shrink:0; }
@@ -119,15 +115,6 @@
     <div class="meta-pill"><span aria-hidden="true">🕘</span> 9h00 – 17h00</div>
     <div class="meta-pill"><span aria-hidden="true">👥</span> Inter-entreprises</div>
   </div>
-</div>
-
-<!-- VIDÉO : remplace l'identifiant YouTube par celui de ta vidéo pour cette session, ou supprime ce bloc -->
-<div class="video-section container" style="padding:0;">
-  <div class="video-header"><span aria-hidden="true">▶</span> Message de votre formateur</div>
-  <div class="video-wrapper portrait">
-    <iframe width="270" height="480" src="https://www.youtube.com/embed/uFahyvx5wDs?si=jQ63vY9TuVM5jGi5" title="Message de votre formateur" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-  </div>
-  <div class="video-caption">Votre formateur · HOP' Formation</div>
 </div>
 
 <div class="section-card container" style="padding:0;">
