@@ -191,9 +191,9 @@
 
     <form id="form" novalidate>
       <div class="form-section-title">1 · Votre contexte</div>
-      <div class="form-group"><label for="nom">Prénom et nom <span style="color:var(--orange-dk)">*</span></label><input type="text" id="nom" name="nom" autocomplete="name" placeholder="Ex : Marie Dupont" required /></div>
-      <div class="form-group"><label for="poste">Votre poste / fonction</label><input type="text" id="poste" name="poste" placeholder="Ex : Vendeuse, chargée d'accueil, dirigeant..." /></div>
-      <div class="form-group"><label for="entreprise">Votre entreprise / structure <span style="color:var(--orange-dk)">*</span></label><input type="text" id="entreprise" name="entreprise" placeholder="Ex : ARCHI 2G, Distri Club Médical, ADHAP, Le Goûter Bigouden..." required /></div>
+      <div class="form-group"><label for="nom">Prénom et nom <span style="color:var(--orange-dk)">*</span></label><input type="text" id="nom" name="nom" autocomplete="name" required /></div>
+      <div class="form-group"><label for="poste">Votre poste / fonction</label><input type="text" id="poste" name="poste" /></div>
+      <div class="form-group"><label for="entreprise">Votre entreprise / structure <span style="color:var(--orange-dk)">*</span></label><input type="text" id="entreprise" name="entreprise" required /></div>
       <div class="form-group"><label for="anciennete">Depuis combien de temps êtes-vous dans ce poste ?</label>
         <select id="anciennete" name="anciennete"><option value="">-- Choisir --</option><option>Moins de 6 mois</option><option>6 mois à 2 ans</option><option>2 à 5 ans</option><option>Plus de 5 ans</option></select></div>
 
@@ -211,11 +211,11 @@
         <div id="skills"></div></fieldset>
 
       <div class="form-group"><label for="situation">Une situation d'accueil ou de vente que vous aimeriez travailler <span class="label-hint">– sans nommer les personnes</span></label>
-        <textarea id="situation" name="situation" placeholder="Ex : Un client réservé qui répond à peine, un client qui hésite sur le prix..."></textarea></div>
+        <textarea id="situation" name="situation"></textarea></div>
 
       <div class="form-section-title">3 · Vos attentes</div>
       <div class="form-group"><label for="attente">Ce que vous voulez vraiment travailler pendant ces deux jours <span style="color:var(--orange-dk)">*</span></label>
-        <textarea id="attente" name="attente" placeholder="Ex : Oser parler de mes produits, être à l'aise dans les premiers échanges..." required></textarea></div>
+        <textarea id="attente" name="attente" required></textarea></div>
       <fieldset class="form-group"><legend>Avez-vous déjà suivi une formation accueil ou vente ?</legend>
         <div class="radio-group">
           <label class="radio-option"><input type="radio" name="formation_deja" value="non"> Non, c'est une première</label>
@@ -224,9 +224,9 @@
         </div></fieldset>
 
       <div class="form-section-title">4 · Informations pratiques</div>
-      <div class="form-group"><label for="email">Votre email <span class="label-hint">– pour vous envoyer les supports après la formation</span></label><input type="email" id="email" name="email" autocomplete="email" placeholder="prenom@exemple.fr" /></div>
+      <div class="form-group"><label for="email">Votre email <span class="label-hint">– pour vous envoyer les supports après la formation</span></label><input type="email" id="email" name="email" autocomplete="email" /></div>
       <div class="form-group"><label for="contrainte">Une contrainte ou une information utile à connaître avant la formation ? <span class="label-hint">– facultatif</span></label>
-        <textarea id="contrainte" name="contrainte" style="min-height:70px;" placeholder="Ex : je dois partir à 16h30, j'ai besoin d'un support en gros caractères..."></textarea></div>
+        <textarea id="contrainte" name="contrainte" style="min-height:70px;"></textarea></div>
 
       <button type="submit" class="btn-submit" id="send"><span>Envoyer mes réponses</span><span aria-hidden="true">→</span></button>
       <div class="error-msg" id="error" role="alert"></div>
