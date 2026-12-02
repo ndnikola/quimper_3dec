@@ -193,18 +193,14 @@
       <div class="form-section-title">1 · Votre contexte</div>
       <div class="form-group"><label for="nom">Prénom et nom <span style="color:var(--orange-dk)">*</span></label><input type="text" id="nom" name="nom" autocomplete="name" required /></div>
       <div class="form-group"><label for="poste">Votre poste / fonction</label><input type="text" id="poste" name="poste" /></div>
-      <div class="form-group"><label for="entreprise">Votre entreprise / structure <span style="color:var(--orange-dk)">*</span></label><input type="text" id="entreprise" name="entreprise" required /></div>
+      <div class="form-group"><label for="entreprise">Votre entreprise / structure <span style="color:var(--orange-dk)">*</span></label>
+        <select id="entreprise" name="entreprise" required><option value="">-- Choisir --</option><option>ARCHI 2G</option><option>Distri Club Médical</option><option>ADHAP / DOMIDOM</option><option>Le Goûter Bigouden</option><option>Autre</option></select></div>
       <div class="form-group"><label for="anciennete">Depuis combien de temps êtes-vous dans ce poste ?</label>
         <select id="anciennete" name="anciennete"><option value="">-- Choisir --</option><option>Moins de 6 mois</option><option>6 mois à 2 ans</option><option>2 à 5 ans</option><option>Plus de 5 ans</option></select></div>
 
       <div class="form-section-title">2 · Votre expérience terrain</div>
-      <fieldset class="form-group"><legend>À quelle fréquence êtes-vous en contact avec des clients ?</legend>
-        <div class="radio-group">
-          <label class="radio-option"><input type="radio" name="frequence" value="rarement"> Rarement (quelques fois par mois)</label>
-          <label class="radio-option"><input type="radio" name="frequence" value="parfois"> Plusieurs fois par semaine</label>
-          <label class="radio-option"><input type="radio" name="frequence" value="souvent"> Tous les jours</label>
-          <label class="radio-option"><input type="radio" name="frequence" value="quotidien"> En continu, c'est le cœur de mon métier</label>
-        </div></fieldset>
+      <div class="form-group"><label for="frequence">À quelle fréquence êtes-vous en contact avec des clients ?</label>
+        <select id="frequence" name="frequence"><option value="">-- Choisir --</option><option>Quelques fois par mois</option><option>Plusieurs fois par semaine</option><option>Tous les jours</option><option>En continu, c'est le cœur de mon métier</option></select></div>
 
       <fieldset class="form-group"><legend>Où en êtes-vous aujourd'hui ? <span style="color:var(--orange-dk)">*</span></legend>
         <p class="scale-legend">1 = pas du tout à l'aise · 3 = moyennement à l'aise · 5 = très à l'aise</p>
@@ -216,12 +212,8 @@
       <div class="form-section-title">3 · Vos attentes</div>
       <div class="form-group"><label for="attente">Ce que vous voulez vraiment travailler pendant ces deux jours <span style="color:var(--orange-dk)">*</span></label>
         <textarea id="attente" name="attente" required></textarea></div>
-      <fieldset class="form-group"><legend>Avez-vous déjà suivi une formation accueil ou vente ?</legend>
-        <div class="radio-group">
-          <label class="radio-option"><input type="radio" name="formation_deja" value="non"> Non, c'est une première</label>
-          <label class="radio-option"><input type="radio" name="formation_deja" value="oui_ancien"> Oui, il y a longtemps</label>
-          <label class="radio-option"><input type="radio" name="formation_deja" value="oui_recent"> Oui, récemment</label>
-        </div></fieldset>
+      <div class="form-group"><label for="formation_deja">Avez-vous déjà suivi une formation accueil ou vente ?</label>
+        <select id="formation_deja" name="formation_deja"><option value="">-- Choisir --</option><option>Non, c'est une première</option><option>Oui, il y a longtemps</option><option>Oui, récemment</option></select></div>
 
       <div class="form-section-title">4 · Informations pratiques</div>
       <div class="form-group"><label for="email">Votre email <span class="label-hint">– pour vous envoyer les supports après la formation</span></label><input type="email" id="email" name="email" autocomplete="email" /></div>
